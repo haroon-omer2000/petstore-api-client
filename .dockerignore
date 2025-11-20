@@ -1,0 +1,9 @@
+.git
+.gitignore
+*.md
+.rspec
+.rubocop.yml
+coverage/
+tmp/
+*.log
+

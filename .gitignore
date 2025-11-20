@@ -1,0 +1,22 @@
+# Dependencies
+Gemfile.lock
+vendor/bundle/
+
+# Coverage reports
+coverage/
+
+# Temporary files
+tmp/
+*.log
+*.tmp
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+

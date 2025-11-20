@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  petstore-client:
+    build: .
+    volumes:
+      - .:/app
+    environment:
+      - PETSTORE_API_KEY=special-key
+      - PETSTORE_BASE_URL=https://petstore.swagger.io/v2
+    command: /bin/bash
+    stdin_open: true
+    tty: true
+
